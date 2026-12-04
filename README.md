@@ -2,7 +2,7 @@
 
 Packing lists that work themselves out.
 
-**[Open the app](https://codemastervy.github.io/pack/)**. It\'s the full app, not a demo: nothing to sign up for, and everything you enter is saved in your browser on your device.
+**[Open the app](https://codemastervy.github.io/pack/)**. It's the full app, not a demo: nothing to sign up for, and everything you enter is saved in your browser on your device.
 
 <p>
   <img src="docs/screenshots/laptop.png" alt="pack on a laptop" width="49%">
