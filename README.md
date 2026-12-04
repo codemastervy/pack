@@ -2,7 +2,7 @@
 
 Packing lists that work themselves out.
 
-**[Try the live demo](https://codemastervy.github.io/pack/)**. Nothing to sign up for; anything you enter stays in your browser.
+**[Open the app](https://codemastervy.github.io/pack/)**. It\'s the full app, not a demo: nothing to sign up for, and everything you enter is saved in your browser on your device.
 
 <p>
   <img src="docs/screenshots/laptop.png" alt="pack on a laptop" width="49%">
@@ -16,6 +16,10 @@ Packing lists that work themselves out.
 - **Change the trip** (another night, rain forecast) and the list updates, keeping your ticks and your own items.
 - **Use again** for a trip you repeat, and **share** the list as text.
 - Works on phones and laptops, light and dark mode. Everything is stored in your browser; back up and restore as a file.
+
+## Sync across devices (optional, not switched on)
+
+A Cloudflare Worker with passkey sign-in and a D1 database is ready in `worker/`, and the app side is in `src/cloud/`. It stays off until you deploy the Worker and set one repo variable. See [docs/CLOUD.md](docs/CLOUD.md).
 
 ## Run it
 
