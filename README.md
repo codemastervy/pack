@@ -10,12 +10,13 @@ Packing lists that work themselves out.
 </p>
 <p align="center"><img src="docs/screenshots/phone.png" alt="pack on a phone" width="280"></p>
 
-- **Plan a trip:** nights away, what kind of trip (flying, road trip, beach, hiking, city, work, camping, snow, with kids, overseas) and the weather. Pack builds the list from about 75 rules, with counts that fit: 9 nights gets 8 pairs of socks, a weekend gets 3; washing available caps clothes at about four days' worth.
-- **Tick things off** as they go in the bag, with a progress bar, per-section groups and "hide packed". Change counts, remove things, add your own.
+- **Plan a trip:** nights away, what kind of trip (flying, road trip, beach, hiking, city, work, camping, snow, with kids, with a pet, overseas, a wedding, filming with a camera or drone) and the weather. Pack builds the list from about 90 rules, with counts that fit: 9 nights gets 8 pairs of socks, a weekend gets 3; washing available caps clothes at about four days' worth.
+- **Tick things off** as they go in the bag, with a progress bar, per-section groups and "hide packed". Change counts, rename or move things, take them off, or add several of your own at once ("snorkel x2, 3 books").
+- **Before you go:** the jobs people forget (check in, tyres, rubbish, windows), and a note on what has to go in carry-on when you're flying.
 - **Remembers:** anything you add by hand comes back on future trips of the same kind ("Snorkel" for beach trips).
-- **Change the trip** (another night, rain forecast) and the list updates, keeping your ticks and your own items.
-- **Use again** for a trip you repeat, and **share** the list as text.
-- Works on phones and laptops, light and dark mode. Everything is stored in your browser; back up and restore as a file.
+- **Change the trip** (another night, rain forecast) and the list updates, keeping your ticks, your own items, the counts you changed and the things you took off.
+- **Use again** for a trip you repeat, **share** or print the list, untick it for **packing to come home**, or get a calendar reminder the night before.
+- Works on phones and laptops, light and dark mode, and without a connection. Everything is stored in your browser; back up and restore as a file.
 
 ## Sync across devices (optional, not switched on)
 
